@@ -1,0 +1,13 @@
+# pkg-config file for NcurSwing. "make install" fills in the @...@ values.
+prefix=@PREFIX@
+exec_prefix=${prefix}
+libdir=@LIBDIR@
+includedir=${prefix}/include
+
+Name: ncurswing
+Description: Java Swing-style TUI toolkit for C on ncurses
+Version: @VERSION@
+Requires.private: ncursesw
+Cflags: -I${includedir}
+Libs: -L${libdir} -lnswing
+Libs.private: -lpthread -lm

@@ -1,0 +1,53 @@
+# NcurSwing code layout. Applied with "make format", checked with "make check-format".
+# The rules that a formatter cannot apply are in CODING_STYLE.md.
+Language: Cpp
+BasedOnStyle: LLVM
+
+# 4 spaces, never tabs, lines up to 100 columns
+IndentWidth: 4
+UseTab: Never
+ColumnLimit: 100
+ContinuationIndentWidth: 4
+
+# braces: "if (x) {" on the same line, and ALWAYS present (also for one statement)
+BreakBeforeBraces: Attach
+InsertBraces: true
+
+# one statement per line: nothing is squeezed onto a single line
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLoopsOnASingleLine: false
+AllowShortFunctionsOnASingleLine: None
+AllowShortBlocksOnASingleLine: Never
+AllowShortCaseLabelsOnASingleLine: false
+AllowShortEnumsOnASingleLine: false
+AllowShortLambdasOnASingleLine: None
+
+# switch: "case" indented inside the switch
+IndentCaseLabels: true
+
+# long calls: one argument per line when they do not fit
+BinPackArguments: false
+BinPackParameters: false
+AllowAllArgumentsOnNextLine: false
+AllowAllParametersOfDeclarationOnNextLine: false
+AlignAfterOpenBracket: Align
+
+# "JTable *table", not "JTable* table"
+PointerAlignment: Right
+DerivePointerAlignment: false
+
+# alignment that makes tables of declarations and macros easy to read
+AlignConsecutiveMacros: Consecutive
+AlignTrailingComments: true
+AlignEscapedNewlines: Left
+
+# blank lines
+MaxEmptyLinesToKeep: 1
+KeepEmptyLinesAtTheStartOfBlocks: false
+
+# includes keep the order they were written in
+SortIncludes: Never
+IncludeBlocks: Preserve
+
+SpaceAfterCStyleCast: false
+ReflowComments: true

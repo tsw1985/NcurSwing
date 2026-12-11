@@ -1,0 +1,15 @@
+# build output (make)
+build/
+
+# examples built in their own folder
+examples/book-contact/book-contact
+examples/book-contact/contact.dat
+examples/app-template/my-app
+
+# editors and tools
+*.swp
+*~
+.vscode/
+.idea/
+.claude/settings.local.json
+__pycache__/

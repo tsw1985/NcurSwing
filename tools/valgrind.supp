@@ -1,0 +1,19 @@
+# Valgrind suppressions for NcurSwing ("make valgrind").
+# ncurses keeps its terminfo data and some buffers until the process ends, by design.
+# That memory is "still reachable" (or "possibly lost": ncurses keeps pointers into the
+# middle of its blocks), not leaked, and it is not ours: hide it so that
+# valgrind only shows problems of NcurSwing and of the application.
+{
+   ncurses-terminfo-kept-until-exit
+   Memcheck:Leak
+   match-leak-kinds: reachable,possible
+   ...
+   obj:*/libtinfo.so*
+}
+{
+   ncurses-screen-kept-until-exit
+   Memcheck:Leak
+   match-leak-kinds: reachable,possible
+   ...
+   obj:*/libncursesw.so*
+}

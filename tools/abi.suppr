@@ -1,0 +1,2 @@
+# abidiff suppressions for "make check-abi" (see the Makefile).
+# Only the public API (include/) is compared: --headers-dir keeps the internal functions out.
